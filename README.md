@@ -1,0 +1,2 @@
+# AutoVault
+Automated Obsidian vault
